@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1822
+slug  : the-gustafson-law
+seal  : 7ff41aa9c9bdd748fb37e17c4ba095d770b44a9bfcbe5819c2331888482a600e
+prev  : adaaa5b8b1541763be15957f5176605eebe60fa3443a8a63700dda7de32b15b1
+link  : 07d3f9c6dccfb74287f2a8670825dda9869a0a48faf9aa0d6b4375c5ff9dcb3b
+head  : 7e665018170751768448e15dcd96e5717acdde382a004e8481e00ab3ab20957f
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
